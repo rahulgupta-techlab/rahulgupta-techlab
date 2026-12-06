@@ -105,7 +105,7 @@ Open to **AI Engineer, ML Engineer, Data Scientist and Forward Deployed Engineer
 | | Company | Role | Year | Type |
 |---|---|---|---|---|
 | 🔴 | **Bosch** | Data Scientist (Working Student) | 2026 |
-| 🔵 | **ZEISS Group · ZEISS SMT** | Data & AI Engineer | 2025 |
+| 🔵 | **ZEISS Group · ZEISS SMT** | Data & AI Engineer Intern | 2025 |
 | 🟠 | **FIR e.V. an der RWTH Aachen** | Research Assistant: Software Engineer and AI Agent for Decision Support | 2025-2026 |
 | 🟡 | **Dr. Gaenswein Consulting** | Data Analytics & Strategy Consultant | 2025 |
 | 🟢 | **Midland Credit Management** | Business Data Analyst | 2024 |
