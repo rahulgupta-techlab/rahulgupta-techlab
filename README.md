@@ -18,7 +18,7 @@
 AI Engineer and Data Scientist with a strong foundation in software engineering and data engineering, bringing 5+ years of experience in full-stack development, data pipelines, production AI, machine learning, and data systems across startups and large enterprises in Germany and India
 
 - 🏭 **Bosch**: product development and solution engineering for remote device management in industrial IoT (edge to cloud), plus industrial AI: predictive maintenance, multivariate time series, computer vision, with MLOps on MLflow.
-- 🤖 **FIR e.V. at RWTH Aachen**: agentic AI and RAG for decision support (LangGraph, MCP, tool calling, hybrid retrieval) with guardrails and an evaluation framework for quality, latency and cost. **+40% context relevance**; Shape process-mining platform with **80% lower API latency**.
+- 🤖 **FIR e.V. at RWTH Aachen**: agentic AI and RAG for decision support (LangGraph, MCP, tool calling, hybrid retrieval) with guardrails and an evaluation framework for quality, latency and cost. **+40% context relevance**; process-mining platform with **80% lower API latency**.
 - 📊 **ZEISS SMT**: production reporting on Databricks (**40% faster refresh**), scheduling optimization and an LLM analytics agent (RAG, NL-to-SQL).
 - 💻 **Cognizant** (4 years): data pipelines, ML features and CI/CD for enterprise software.
 
@@ -104,7 +104,7 @@ Open to **AI Engineer, ML Engineer, Data Scientist and Forward Deployed Engineer
 
 | | Company | Role | Year | Type |
 |---|---|---|---|---|
-| 🔴 | **Bosch** | Data Scientist | 2026 |
+| 🔴 | **Bosch** | Data Scientist (Working Student) | 2026 |
 | 🔵 | **ZEISS Group · ZEISS SMT** | Data & AI Engineer | 2025 |
 | 🟠 | **FIR e.V. an der RWTH Aachen** | Research Assistant: Software Engineer and AI Agent for Decision Support | 2025-2026 |
 | 🟡 | **Dr. Gaenswein Consulting** | Data Analytics & Strategy Consultant | 2025 |
