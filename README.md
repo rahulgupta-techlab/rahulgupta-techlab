@@ -33,19 +33,21 @@ Open to **AI Engineer, ML Engineer, Data Scientist and Forward Deployed Engineer
 
 ## Featured Projects
 
+Selected projects with measured results. To protect the work, source code is not public. **Code walkthroughs, architecture and live demos are available on request**: send me an email or a message on LinkedIn.
+
 | Project | What it does | Result |
 |---|---|---|
-| [grounded-docs](https://github.com/rahulgupta-devdemo/grounded-docs) | Full-stack EN/DE document chat: React + FastAPI, Qdrant vector search, Gemini with model fallback, page-level citations; Docker Compose with nginx | Right page ranked first for 88% of 24 test questions (MRR 0.91); 8/8 unanswerable questions declined |
-| [llm-security-gateway](https://github.com/rahulgupta-techlab/llm-security-gateway) | OpenAI-compatible proxy that blocks prompt injection and secret leaks and masks PII in both directions; vLLM via Docker Compose, CI | 75% detection, 0% false positives on a 24-prompt benchmark |
-| [multilingual-rag-chatbot](https://github.com/rahulgupta-techlab/multilingual-rag-chatbot) | EN/DE RAG with citations and cross-lingual retrieval; hybrid BM25 + dense search with Reciprocal Rank Fusion | Cross-lingual top-1: 4/4 vs 2/4 lexical baseline |
-| [llm-eval-harness](https://github.com/rahulgupta-techlab/llm-eval-harness) | Scores LLM/RAG systems on correctness, groundedness, refusal, latency and cost | Catches a hallucinating system that keyword metrics rate as perfect |
-| [hybrid-search-retrieval](https://github.com/rahulgupta-techlab/hybrid-search-retrieval) | BM25 (from scratch) vs dense vs hybrid retrieval, measured with recall@k and MRR | Hybrid recall@3 = 1.0 |
-| [mcp-knowledge-server](https://github.com/rahulgupta-techlab/mcp-knowledge-server) | MCP server giving agents guarded tools: read-only SQL, document search, path-traversal checks | 16 tests incl. end-to-end MCP session |
-| [cloud-mlops-pipeline](https://github.com/rahulgupta-techlab/cloud-mlops-pipeline) | Trains a scikit-learn classifier and serves it through a validated FastAPI endpoint; Docker image, Kubernetes manifests | GitHub Actions runs the tests on every push; latest run passing |
-| [mlops-model-monitoring](https://github.com/rahulgupta-techlab/mlops-model-monitoring) | FastAPI service that compares production batches to a reference dataset, feature by feature, using PSI and KS tests | 12 tests, incl. a deliberately shifted batch that must trip the alert (PSI > 0.2 or KS p < 0.05) |
-| [streaming-pipeline-demo](https://github.com/rahulgupta-techlab/streaming-pipeline-demo) | Kafka-style producer and consumer with event-time tumbling-window aggregation, on an in-memory asyncio topic (no broker needed) | 16 tests incl. end-to-end producer-to-aggregator flow |
-| [timeseries-forecasting-service](https://github.com/rahulgupta-techlab/timeseries-forecasting-service) | Forecasting API using Holt's linear trend, with MAE/RMSE backtesting on held-out data | 13 tests, incl. backtest math checked against a hand-computed example |
-| [llm-tool-agent-demo](https://github.com/rahulgupta-techlab/llm-tool-agent-demo) | ReAct agent loop with a pluggable LLM interface, shipped with a rule-based stub; calculator tool uses AST parsing, never `eval` | 16 test functions incl. unsafe-input rejection; runs with no API key |
+| **grounded-docs** | Full-stack EN/DE document chat: React + FastAPI, Qdrant vector search, Gemini with model fallback, page-level citations; Docker Compose with nginx | Right page ranked first for 88% of 24 test questions (MRR 0.91); 8/8 unanswerable questions declined |
+| **llm-security-gateway** | OpenAI-compatible proxy that blocks prompt injection and secret leaks and masks PII in both directions; vLLM via Docker Compose, CI | 75% detection, 0% false positives on a 24-prompt benchmark |
+| **multilingual-rag-chatbot** | EN/DE RAG with citations and cross-lingual retrieval; hybrid BM25 + dense search with Reciprocal Rank Fusion | Cross-lingual top-1: 4/4 vs 2/4 lexical baseline |
+| **llm-eval-harness** | Scores LLM/RAG systems on correctness, groundedness, refusal, latency and cost | Catches a hallucinating system that keyword metrics rate as perfect |
+| **hybrid-search-retrieval** | BM25 (from scratch) vs dense vs hybrid retrieval, measured with recall@k and MRR | Hybrid recall@3 = 1.0 |
+| **mcp-knowledge-server** | MCP server giving agents guarded tools: read-only SQL, document search, path-traversal checks | 16 tests incl. end-to-end MCP session |
+| **cloud-mlops-pipeline** | Trains a scikit-learn classifier and serves it through a validated FastAPI endpoint; Docker image, Kubernetes manifests | GitHub Actions runs the tests on every push; latest run passing |
+| **mlops-model-monitoring** | FastAPI service that compares production batches to a reference dataset, feature by feature, using PSI and KS tests | 12 tests, incl. a deliberately shifted batch that must trip the alert (PSI > 0.2 or KS p < 0.05) |
+| **streaming-pipeline-demo** | Kafka-style producer and consumer with event-time tumbling-window aggregation, on an in-memory asyncio topic (no broker needed) | 16 tests incl. end-to-end producer-to-aggregator flow |
+| **timeseries-forecasting-service** | Forecasting API using Holt's linear trend, with MAE/RMSE backtesting on held-out data | 13 tests, incl. backtest math checked against a hand-computed example |
+| **llm-tool-agent-demo** | ReAct agent loop with a pluggable LLM interface, shipped with a rule-based stub; calculator tool uses AST parsing, never `eval` | 16 test functions incl. unsafe-input rejection; runs with no API key |
 
 ---
 
